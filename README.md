@@ -28,6 +28,19 @@ For each request:
 
 See a full before and after in [examples/class-booking-cancellation.md](examples/class-booking-cancellation.md).
 
+## Decisions I made
+
+- **Acceptance criteria as a checklist, not Given / When / Then.** A checklist is quicker for testers to tick off and easier for the business to read. Gherkin is still there for teams that want it.
+- **Real roles, never "user".** "As a user" hides who the story is for, and so who to ask when something is unclear.
+- **At most three questions, each with a recommended answer.** Long question lists stall work. A recommendation lets the person reply "yes" and move on.
+- **Ideas go under Suggestions, not into the stories.** It is easy for a helpful tool to grow scope nobody asked for.
+
+## Limits
+
+- It only knows what you give it. It cannot see your product, so it may write a story for something that already exists. Tell it what works today.
+- It suggests the split into stories. Your team still decides the size and order.
+- A person must review every story before it goes to developers.
+
 ## Install
 
 ### Claude Code
